@@ -7,4 +7,4 @@
   - **this function will be called once user sign up and user want to synchronize**
 - synchronize contact
   - synchronize contact with sharecam friends without upload local contacts to parse server
- ** - this function will be called once users start ShareActivity**
+  - **this function will be called once users start ShareActivity**
