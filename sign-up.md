@@ -11,3 +11,4 @@
   - find new friend
     - synchronize contacts with friends in parse server and save new friends in parse
     - client get new friends from parse and pin all of that
+  - complete siging up process ( the completed attribute of user class will be "true")
