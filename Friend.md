@@ -1,0 +1,2 @@
+1. client get friends list when user sign up (after synchronizing // refer to contact)
+2. client get friends list whenever user start app  (when there was new user added to current user's contact, new user would be friend of current user. For getting this case, client should get friends list whenever user start app)
