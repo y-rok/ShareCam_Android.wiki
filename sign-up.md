@@ -5,10 +5,10 @@
 3. update profile and user name
 4. initialze
   - synchronize contact
-    - delete all contacts in parse and upload local contacts to parse server
-  - find new friend
-    - synchronize contacts with friends in parse server and save new friends in parse
-
+    - delete all contacts in parse and upload local contacts to Parse server
+    - if there is other users having current user's phone number in Contact, add current user to their friend list
+  - find friends with contact
+    - find friends and add to Friend class in Parse server
   - get existing friends
-    - get all existing friends from parse server and pin all of that (save to local store)
+    - get all existing friends from Parse server and pin all of that (save to local store)
   - complete signing up process ( the "completed" attribute of user class will be "true")
