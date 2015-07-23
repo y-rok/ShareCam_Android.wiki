@@ -1,5 +1,5 @@
 - initialize contact
-  - upload contact information to parse with deleting existing contact rows in parse server
+  - when user sign up, upload contact information to parse with deleting existing contact rows in parse server
   - The form of phone number,which is saved with country,should be like "+821033575960"
     - 821033579560 -> +821033579560
     - 01033579560 -> +821033579560
