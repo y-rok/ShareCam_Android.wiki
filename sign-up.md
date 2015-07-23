@@ -1,4 +1,4 @@
-1. sign up
+1. sign up 
   - facebook
 2. register phone number
   - verify phone number by sending message to client and confirming that
@@ -11,4 +11,4 @@
     - find friends and add to Friend class in Parse server
   - get existing friends
     - get all existing friends from Parse server and pin all of that (save to local store)
-  - complete signing up process ( the "completed" attribute of user class will be "true")
+  - complete signing up process ( the "completed" field of user class will be "true")
