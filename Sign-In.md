@@ -1,4 +1,4 @@
-1. Facebook Sign In
+1. Facebook Sign In  `_**implemented**_`
 2. initialize 
   - synchronize contact
     - delete all contacts in parse and upload local contacts to Parse server
