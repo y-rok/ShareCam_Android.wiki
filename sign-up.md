@@ -1,4 +1,4 @@
-1. sign up 
+1. sign up `implemented`
   - facebook
 2. register phone number
   - verify phone number by sending message to client and confirming that
