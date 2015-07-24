@@ -1,9 +1,13 @@
-1. sign up `implemented`
+1. sign up    _`implemented`_
   - facebook
-2. register phone number
+
+2. register phone number   _`implemented`_
   - verify phone number by sending message to client and confirming that
-3. update profile and user name
-4. initialize
+
+3. update profile and user name   _`implementing`_
+`changing profile picture doesn't work`
+
+4. initialize   _`implemented`_
   - if there is other users having current user's phone number in Contact, add current user to their friend list
   - synchronize contact
     - delete all contacts in parse and upload local contacts to Parse server
