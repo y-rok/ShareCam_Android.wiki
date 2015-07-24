@@ -4,7 +4,7 @@
     - 821033579560 -> +821033579560
     - 01033579560 -> +821033579560
   - synchronize contact with sharecam friends ( it will be done in parse cloud code )
-  - **this function will be called once user sign up, sign in**
+  - this function will be called once user sign up, sign in
 
 - synchronize contact   **_`implementing`_**
   - synchronize contact data of device with contact data of parse (check if there are added ones or deleted ones)   **_`implemented`_**
