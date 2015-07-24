@@ -3,7 +3,7 @@
 2. register phone number
   - verify phone number by sending message to client and confirming that
 3. update profile and user name
-4. initialze
+4. initialize
   - if there is other users having current user's phone number in Contact, add current user to their friend list
   - synchronize contact
     - delete all contacts in parse and upload local contacts to Parse server
