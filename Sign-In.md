@@ -1,5 +1,5 @@
 1. Facebook Sign In  **_`implemented`_**
-2. initialize 
+2. initialize  **_`implemented`_**
   - synchronize contact
     - delete all contacts in parse and upload local contacts to Parse server
   - find friends with contact
