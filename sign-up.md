@@ -1,10 +1,10 @@
 1. sign up    **_`implemented`_**
   - facebook
 
-2. register phone number    ** _`implemented`_**
+2. register phone number    **_`implemented`_**
   - verify phone number by sending message to client and confirming that
 
-3. update profile and user name    ** _`implementing`_**  <br />
+3. update profile and user name     **_`implementing`_**  <br />
 `changing profile picture doesn't work`
 
 4. initialize   **_`implemented`_**  
