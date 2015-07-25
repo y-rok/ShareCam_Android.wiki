@@ -1,2 +1,2 @@
-1. client get friends list when user sign up (after synchronizing // refer to contact)
-2. client get friends list whenever user start app  (when there was new user added to current user's contact, new user would be friend of current user. For getting this case, client should get friends list whenever user start app)
+1. 사용자가 회원가입 혹은 로그인시에 모든 친구 목록을 불러와 로컬에 저장한다. (불러오기 전에 연락처 목록을 서버에 업로드 하고 친구목록을 동기화하는 과정을 거친다.)    **_`implemented`_**
+2. 앱을 킬 때 마다 (추가, 제거, 수정된) 친구 목록이 있는지 확인하다. 있을 경우 서버로 부터 불러와 로컬과 동기화 시킨다.
