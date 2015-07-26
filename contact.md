@@ -9,4 +9,4 @@
 - synchronize contact   **_`implementing`_**
   - synchronize contact data of device with contact data of parse (check if there are added ones or deleted ones)   **_`implemented`_**
   - if there are added phone number, check if there are users having these phone number. If there is, add those to friend   **_`implemented`_**
-  -  **this function will be called when user request or automatically    _`not implemented`_**
+  -  **this function will be called when user request or automatically (30분에 1번 동기화 (앱을 킬 때))    _`not implemented`_**
