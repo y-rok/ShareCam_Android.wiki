@@ -6,7 +6,7 @@
   - synchronize contact with sharecam friends ( it will be done in parse cloud code )
   - this function will be called once user sign up, sign in
 
-- synchronize contact   **_`implementing`_**
+- synchronize contact   **_`implemented`_**
   - synchronize contact data of device with contact data of parse (check if there are added ones or deleted ones)   **_`implemented`_**
   - if there are added phone number, check if there are users having these phone number. If there is, add those to friend   **_`implemented`_**
   -  **this function will be called automatically or manually (15분에 1번 동기화 (앱을 킬 때))    **_`implemented`_**
